@@ -1,0 +1,9 @@
+//@version=6
+indicator("ApexSMC Pro v1.0", overlay = true, max_lines_count = 500, max_labels_count = 500, max_boxes_count = 500)
+
+//==================================================
+// ApexSMC Pro v1.0
+// Trade Like Institutions, Not Emotions.
+//==================================================
+
+plot(close, display = display.none)
